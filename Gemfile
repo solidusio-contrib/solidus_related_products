@@ -26,6 +26,7 @@ if branch == 'main' || branch >= 'v4.4'
 end
 
 gem 'coffee-rails', '~> 5.0'
+gem 'json', '< 3'
 
 rails_version = ENV.fetch('RAILS_VERSION', '7.2')
 gem 'rails', "~> #{rails_version}"
